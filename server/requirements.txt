@@ -1,0 +1,15 @@
+Flask==3.0.0
+flask-cors==4.0.0
+Werkzeug==3.0.1
+mediapipe==0.10.11
+opencv-python-headless==4.10.0.84
+numpy==1.24.4
+Pillow==10.2.0
+
+# LLM & AI Inference (Cloud-based via Groq)
+langchain==0.1.5
+langchain-core==0.1.23
+langchain-groq==0.0.1
+
+# Utilities
+python-dotenv==1.0.0        # To manage environment variables safely
