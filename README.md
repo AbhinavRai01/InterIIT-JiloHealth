@@ -2,7 +2,7 @@
 
 QuickCheck is a Flutter-based mobile application with a Python Flask backend that uses AI to analyze facial features and provide health assessments.
 
-## 🚀 Features
+## Features
 
 - **AI Health Diagnosis**: Capture images of eyes, teeth, and tongue for health analysis
 - **Multi-condition Detection**:
@@ -17,7 +17,7 @@ QuickCheck is a Flutter-based mobile application with a Python Flask backend tha
 - **Emergency Detection**: Keyword-based emergency symptom detection
 - **Symptom Analysis**: Voice and text input for symptom description
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 JiloHealth/
@@ -40,7 +40,7 @@ JiloHealth/
 └── README.md
 ```
 
-## 🛠️ Setup Instructions
+## Setup Instructions
 
 ### Prerequisites
 
@@ -122,7 +122,7 @@ JiloHealth/
    flutter run -d chrome
    ```
 
-## 🔑 Environment Variables
+## Environment Variables
 
 ### Backend (.env in server/)
 
@@ -140,7 +140,7 @@ PORT=5000
 - Flask Server URL
 - Firebase configuration
 
-## 🌐 API Endpoints
+## API Endpoints
 
 ### Flask Server (`http://localhost:5000`)
 
@@ -149,7 +149,7 @@ PORT=5000
 - **POST /api/chat** - Medical chat with AI
 - **POST /api/extract** - Extract facial features from images
 
-## 🧪 Technologies Used
+## Technologies Used
 
 ### Frontend
 
@@ -175,7 +175,7 @@ PORT=5000
 - **Fuzzy Logic** - Intelligent symptom combination
 - **MediaPipe Face Mesh** - 468-point facial landmarks
 
-## 🏥 Health Detection Algorithms
+## Health Detection Algorithms
 
 ### Anemia Detection
 
@@ -199,7 +199,7 @@ PORT=5000
 - Fuzzy logic combining conjunctivitis + white tongue coating
 - Eye as primary indicator, tongue as secondary
 
-## 📱 App Screens
+## App Screens
 
 1. **Login/Signup** - Firebase authentication
 2. **Home** - Start diagnosis or AI chat
@@ -208,29 +208,29 @@ PORT=5000
 5. **Review & Analysis** - View captured images and health analysis
 6. **Medical Chat** - AI-powered medical Q&A
 
-## 🌍 Localization
+## Localization
 
 - English (en)
 - Hindi (हिंदी) (hi)
 
 All UI elements and AI responses support both languages.
 
-## 🔒 Security Notes
+## Security Notes
 
 - **DO NOT** commit `.env` files to git
 - **DO NOT** commit API keys or secrets
 - **DO NOT** commit Firebase configuration files
 - Always use `.env.example` as a template
 
-## 📝 License
+## License
 
 This project is for hackathon/educational purposes.
 
-## 👥 Contributors
+## Contributors
 
 Built for a hackathon with ❤️
 
-## 🚧 Troubleshooting
+## Troubleshooting
 
 ### Flask server won't start
 
@@ -257,10 +257,11 @@ flutter run
 pip install mediapipe==0.10.11 numpy==1.24.4
 ```
 
-## 📞 Support
+## Support
 
 For issues and questions, please check the code documentation or create an issue in the repository.
 
 ---
 
-**⚠️ Medical Disclaimer**: This app is for educational and informational purposes only. Always consult a qualified healthcare professional for medical advice, diagnosis, or treatment.
+**Medical Disclaimer**: This app is for educational and informational purposes only. Always consult a qualified healthcare professional for medical advice, diagnosis, or treatment.
+
