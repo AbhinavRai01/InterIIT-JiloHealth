@@ -21,7 +21,7 @@ app.config['DEBUG'] = os.environ.get('FLASK_DEBUG', 'True') == 'True'
 app.config['MAX_CONTENT_LENGTH'] = int(os.environ.get('MAX_CONTENT_LENGTH', 50 * 1024 * 1024))  # 50MB default
 
 # Groq API Configuration
-GROK_API_KEY = os.environ.get('GROQ_API_KEY', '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')
+GROK_API_KEY = os.environ.get('GROQ_API_KEY')
 
 if not GROK_API_KEY or GROK_API_KEY == 'your-groq-api-key-here':
     print("⚠️  WARNING: GROQ_API_KEY not set in environment variables!")
